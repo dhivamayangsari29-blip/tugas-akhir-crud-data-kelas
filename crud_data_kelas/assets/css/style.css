@@ -1,0 +1,121 @@
+
+/* Pengaturan dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #fff8fa;
+    color: #526052;
+    padding: 35px;
+}
+
+/* Judul utama */
+h1 {
+    color: #bd8298;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+p {
+    color: #78917c;
+    font-size: 17px;
+    margin-bottom: 25px;
+}
+
+/* Tombol navigasi */
+a {
+    text-decoration: none;
+}
+
+body > a {
+    display: inline-block;
+    padding: 11px 18px;
+    border-radius: 9px;
+    margin-right: 8px;
+    background-color: #dcebdd;
+    color: #52745a;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+body > a:hover {
+    background-color: #c6dec9;
+}
+
+/* Tabel */
+table {
+    width: 100%;
+    max-width: 1000px;
+    margin-top: 22px;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+th {
+    background-color: #f3dce5;
+    color: #81566a;
+    padding: 16px;
+    text-align: center;
+}
+
+td {
+    padding: 14px;
+    border-bottom: 1px solid #f1e6e9;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background-color: #f7fbf6;
+}
+
+tr:hover {
+    background-color: #fff0f4;
+}
+
+/* Tombol Edit dan Hapus */
+td a {
+    display: inline-block;
+    padding: 7px 12px;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+td a:first-child {
+    background-color: #dcebdd;
+    color: #52745a;
+}
+
+td a:last-child {
+    background-color: #f5dce3;
+    color: #a65e78;
+}
+
+td a:hover {
+    opacity: 0.75;
+}
+
+/* Tampilan layar kecil */
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 8px 5px;
+    }
+}
